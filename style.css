@@ -1,0 +1,86 @@
+.fam {
+    font-size: 20px;
+    line-height: 1.5;
+    color: #333;
+    text-align: justify;
+    background-color: bisque;
+}
+
+body {
+    background-color:beige;
+    padding: 20px;
+    
+}
+
+h1{
+font-family: roboto slab;
+    font-size: 45px;
+    color: #333;
+}
+
+.mybutton {
+    background-color: bisque;
+    border: none;
+    color: rgb(148, 148, 173);
+    padding: 15px 32px;
+    text-align: left;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.card img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .card {
+      margin-bottom: 30px;
+      background-color:rgb(236, 180, 237);
+    }
+
+    #slogan{
+        font-size: 28px;
+        line-height: 1.5;
+        text-align: center;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+    .card-text {
+        font-size: 18px;
+        line-height: 1.6;
+        text-align: justify;
+        margin-top: 10px;
+    }
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+        font-size: 28px;
+    }
+
+    .form-label {
+        font-weight: bold;
+        font-size: 25px;
+    }
+
+    .form-control {
+        border-radius: 5px;
+        padding: 10px;
+        font-size: 15px;
+    }
+
+    .product {
+        margin-right: 15px;
+        margin-bottom: 15px;
+    }
+
+    .prod-name {
+        font-size: 20px;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+    .form-check {
+        margin-bottom: 10px;
+    }

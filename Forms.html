@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+      <!-- bootstrap -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  
+ <div class="container-fluid my-5">
+    <h1 class="mb-4 text-center">Kimberly Bakes Customer Survey Form</h1>
+
+    <form>
+      <!-- Name -->
+      <div class="mb-3">
+        <label for="name" class="form-label">Full Name</label>
+        <input type="text" class="form-control" id="name" placeholder="Enter your full name" required>
+      </div>
+
+      <!-- Email -->
+      <div class="mb-3">
+        <label for="email" class="form-label">Email address</label>
+        <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+      </div>
+
+      <!-- Satisfaction Rating -->
+      <div class="mb-3">
+        <label class="form-label">How satisfied are you with our service?</label>
+        <select class="form-select" required>
+          <option selected disabled value="">Choose one</option>
+          <option>Very Satisfied</option>
+          <option>Satisfied</option>
+          <option>Neutral</option>
+          <option>Dissatisfied</option>
+          <option>Very Dissatisfied</option>
+        </select>
+      </div>
+
+      <!-- Products Used -->
+      <div class="mb-3">
+        <label class="form-label">Which of our products have you used?</label>
+        <div class="form-check">
+          <input class="product" type="checkbox" value="cupcake" id="product1">
+          <label class="prod-name" for="product1">Cupcake</label>
+        </div>
+        <div class="form-check">
+          <input class="product" type="checkbox" value="Croissant" id="product2">
+          <label class="prod-name" for="product2">Croissant</label>
+        </div>
+        <div class="form-check">
+          <input class="product" type="checkbox" value=" Matcha Tiramisu" id="product3">
+          <label class="prod-name" for="product3">Matcha Tiramisu</label>
+        </div>
+        <div class="form-check">
+          <input class="product" type="checkbox" value="meatpie" id="product4">
+          <label class="prod-name" for="product4">Meat Pie</label>
+        </div>
+        <div class="form-check">
+          <input class="product" type="checkbox" value="donut" id="product5">
+          <label class="prod-name" for="product5">Donut</label>
+        </div>
+        <div class="form-check">
+          <input class="product" type="checkbox" value="Lazy Cat Cake" id="product6">
+          <label class="prod-name" for="product6">Lazy Cat Cake</label>
+        </div>
+        <div class="form-check">
+            <input class="product" type="checkbox" value="Pound Cake" id="product7">
+            <label class="prod-name" for="product7">Pound Cake</label>
+        </div>
+        <div class="form-check">
+            <input class="product" type="checkbox" value="Red Velvet" id="product8">
+            <label class="prod-name" for="product8">Red Velvet</label>
+        </div>
+        <div class="form-check">
+            <input class="product" type="checkbox" value="cinnamon Rolls" id="product9">
+            <label class="prod-name" for="product9">Cinnamon Rolls</label>
+        </div>
+      </div>
+
+      <!-- Recommend -->
+      <div class="mb-3">
+        <label class="form-label">Would you recommend us to a friend?</label>
+        <div class="form-check">
+          <input class="product" type="radio" name="recommend" id="recommendYes" value="yes" required>
+          <label class="prod-name" for="recommendYes">Yes</label>
+        </div>
+        <div class="form-check">
+          <input class="product" type="radio" name="recommend" id="recommendNo" value="no">
+          <label class="prod-name" for="recommendNo">No</label>
+        </div>
+      </div>
+
+      <!-- Feedback -->
+      <div class="mb-3">
+        <label for="feedback" class="form-label">Additional Comments</label>
+        <textarea class="form-control" id="feedback" rows="4" placeholder="Your feedback..."></textarea>
+      </div>
+
+      <!-- Submit Button -->
+      <button type="submit" class="btn btn-primary">Submit Survey</button>
+    </form>
+  </div>
+  
+  <br>
+  <button class="mybutton"><a href="family.html">Go to Family Page</a></button>
+     <br>
+     <button class="mybutton"><a href="tables.html">Go to Tables Page</a></button>
+     <br>
+     <button class="mybutton"><a href="cards.html">Go to Cards Page</a></button>
+    </div>
+
+</body>
+</html>
